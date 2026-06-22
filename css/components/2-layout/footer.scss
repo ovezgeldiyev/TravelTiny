@@ -1,0 +1,163 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.footer {
+  background: $black;
+  color: $white;
+  &__inner {
+    padding: 118px 0 135px;
+    &-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    &-side {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      a {
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 700;
+        color: $white;
+        &.active {
+          text-decoration: underline;
+        }
+        &:hover {
+          opacity: 1;
+          color: $primary;
+        }
+      }
+    }
+    &-logo {
+      width: 82px;
+      display: flex;
+      margin-bottom: 56px;
+      img {
+        width: 100%;
+      }
+    }
+    &-links {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 14px;
+      width: calc(100% - 300px);
+      max-width: 460px;
+    }
+    &-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      a {
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 700;
+        color: $white;
+        margin-bottom: 36px;
+        &.active {
+          text-decoration: underline;
+        }
+        &:hover {
+          opacity: 1;
+          color: $primary;
+        }
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  &Logo {
+    width: 109%;
+    margin-left: -2.5%;
+    display: flex;
+    margin-bottom: -4.5%;
+    pointer-events: none;
+    img {
+      width: 100%;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .footer {
+    &__inner {
+      padding: 100px 0;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .footer {
+    &__inner {
+      padding: 80px 0;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .footer {
+    &__inner {
+      &-logo {
+        width: 76px;
+        margin-bottom: 46px;
+      }
+      &-links {
+        width: calc(100% - 120px);
+        max-width: 430px;
+        padding-top: 10px;
+      }
+      &-col {
+        a {
+          margin-bottom: 32px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .footer {
+    &__inner {
+      &-row {
+        flex-direction: column;
+        align-items: center;
+      }
+      &-logo {
+        margin-bottom: 35px;
+      }
+      &-side {
+        margin-bottom: 22px;
+        align-items: center;
+        a {
+          font-size: 18px;
+        }
+      }
+      &-links {
+        width: 100%;
+        justify-content: center;
+        padding: 0;
+        flex-direction: column;
+        align-items: center;
+        a {
+          margin: 0 0 22px 0;
+          font-size: 18px;
+        }
+      }
+      &-col {
+        align-items: center;
+        margin-bottom: 22px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .footer {
+    &__inner {
+      padding: 50px 0 40px;
+    }
+  }
+}

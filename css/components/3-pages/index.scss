@@ -1,0 +1,632 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.hero {
+  position: relative;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    pointer-events: none;
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 45%;
+      content: "";
+      background: linear-gradient(180deg, #ffffff 0%, #ffffff00 100%);
+    }
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    padding: 318px 0 118px;
+    min-height: 1946px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    &-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    &-row {
+      width: 90%;
+      max-width: 1033px;
+      display: flex;
+      justify-content: space-between;
+    }
+    &-col {
+      display: flex;
+      flex-direction: column;
+      color: $white;
+      a {
+        color: $white;
+        &:hover {
+          opacity: 1;
+          color: $primary;
+        }
+      }
+    }
+  }
+}
+// 1460px
+@include xxxxlg-xxxxxlg {
+  .hero {
+    &__inner {
+      padding: 270px 0 100px;
+      min-height: 1800px;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .hero {
+    &__inner {
+      padding: 220px 0 80px;
+      min-height: 1600px;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .hero {
+    &__inner {
+      padding: 180px 0 80px;
+      min-height: 1300px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .hero {
+    &__inner {
+      min-height: 100vh;
+      padding: 140px 0 50px;
+      &-row {
+        width: 100%;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .hero {
+    &__inner {
+      padding: 120px 0 30px;
+    }
+  }
+}
+.miracle {
+  padding: 146px 0 120px;
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+  }
+  &Content {
+    width: calc(59% - 15px);
+    max-width: 705px;
+    &__title {
+      margin-bottom: 30px;
+      max-width: 662px;
+    }
+    &__row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+    }
+    h2 {
+      margin-bottom: 24px;
+    }
+  }
+  &Banner {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: calc(41% - 15px);
+    max-width: 495px;
+    transform: translateY(-50%);
+  }
+  &Place {
+    width: calc(41% - 15px);
+    max-width: 495px;
+    &__inner {
+      width: 100%;
+      padding-bottom: 159%;
+    }
+  }
+  &Item {
+    margin: 28px 15px;
+    width: calc(50% - 30px);
+    max-width: 315px;
+    &__icon {
+      height: 38px;
+      display: flex;
+      align-items: flex-end;
+      margin-bottom: 10px;
+      &.sm {
+        img {
+          height: 90%;
+        }
+      }
+      img {
+        height: 100%;
+      }
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .miracle {
+    padding: 120px 0 100px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .miracle {
+    padding: 80px 0;
+    &Content {
+      &__title {
+        margin-bottom: 20px;
+      }
+      &__row {
+        margin: 0 -10px;
+      }
+      h2 {
+        margin-bottom: 16px;
+      }
+    }
+    &Item {
+      margin: 18px 10px;
+      width: calc(50% - 20px);
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .miracle {
+    padding: 60px 0;
+    &__inner {
+      flex-direction: column;
+    }
+    &Content {
+      width: 100%;
+      max-width: unset;
+      margin-bottom: 0;
+      &__title {
+        max-width: unset;
+        margin-bottom: 30px;
+      }
+      &__row {
+        margin: 0 -15px;
+      }
+    }
+    &Banner {
+      position: static;
+      width: 100%;
+      max-width: unset;
+      transform: translate(0);
+      margin-bottom: 20px;
+      .video {
+        padding-bottom: 80%;
+      }
+    }
+    &Place {
+      display: none;
+    }
+    &Item {
+      margin: 20px 15px;
+      width: calc(50% - 30px);
+      max-width: unset;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .miracle {
+    padding: 40px 0;
+    &Content {
+      &__title {
+        margin-bottom: 24px;
+      }
+      &__row {
+        flex-direction: column;
+        margin: 0;
+      }
+    }
+    &Item {
+      margin: 0 0 24px 0;
+      width: 100%;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    &Banner {
+      width: 100%;
+      max-width: unset;
+      margin-bottom: 30px;
+      .video {
+        padding-bottom: 159%;
+        &__play {
+          width: 60px;
+          height: 60px;
+          span {
+            svg {
+              width: 20px;
+              height: 24px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.features {
+  padding: 120px 0 210px;
+  &__inner {
+    &-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+  }
+  &Item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    color: $white;
+    &:hover {
+      opacity: 1;
+      img {
+        transform: scale(1.1);
+      }
+    }
+    &.base {
+      .featuresItem {
+        &__content {
+          &::before {
+            display: none;
+          }
+        }
+      }
+    }
+    &:nth-child(1) {
+      grid-column: 1 / 2;
+      grid-row: span 2;
+      .featuresItem {
+        &__content {
+          &::before {
+            min-height: 340px;
+          }
+        }
+      }
+    }
+    &:nth-child(2) {
+      grid-column: 2 / 3;
+      grid-row: span 1;
+    }
+    &:nth-child(3) {
+      grid-column: 2 / 3;
+      grid-row: span 1;
+    }
+    &__image {
+      width: 100%;
+      height: 100%;
+      padding-bottom: 63%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.5s ease;
+      }
+    }
+    &__content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      z-index: 2;
+      padding: 44px 34px;
+      &::before {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 224px;
+        content: "";
+        pointer-events: none;
+        background: linear-gradient(180deg, #00000000 0%, #000000 100%);
+      }
+    }
+    &__buttons {
+      display: flex;
+      .button {
+        margin-right: 25px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    h2 {
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+    }
+    .button {
+      position: relative;
+      z-index: 2;
+    }
+  }
+  .title {
+    margin-bottom: 90px;
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .features {
+    padding: 80px 0 160px;
+  }
+  .title {
+    margin-bottom: 70px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .features {
+    padding: 60px 0 120px;
+    &Item {
+      &__content {
+        padding: 30px 24px;
+      }
+      h2 {
+        font-size: 25px;
+        line-height: 133%;
+      }
+    }
+    .title {
+      margin-bottom: 50px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .features {
+    padding: 50px 0 90px;
+    &__inner {
+      &-row {
+        gap: 20px;
+      }
+    }
+    &Item {
+      &__content {
+        padding: 24px 20px;
+      }
+      &__buttons {
+        .button {
+          margin-right: 14px;
+        }
+      }
+      h2 {
+        font-size: 20px;
+        margin-bottom: 16px;
+      }
+      .button {
+        padding: 9px 16px;
+        font-size: 14px;
+      }
+    }
+    .title {
+      margin-bottom: 30px;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .features {
+    &__inner {
+      &-row {
+        display: flex;
+        gap: unset;
+        flex-direction: column;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin-bottom: 20px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .features {
+    padding: 40px 0 50px;
+    &Item {
+      &__content {
+        padding: 20px;
+      }
+      h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+      .button {
+        padding: 8px 16px;
+        font-size: 12px;
+      }
+    }
+  }
+}
+.parts {
+  background: $primary;
+  padding: 200px 0 185px;
+  &__inner {
+    &-slider {
+      margin: 0 -10px;
+      padding-bottom: 105px;
+      position: relative;
+    }
+  }
+  .swiper {
+    &-slide {
+      padding: 0 10px;
+    }
+    &-scrollbar {
+      background: rgba($color: #000000, $alpha: 0.08);
+      height: 2px !important;
+      width: calc(100% - 20px) !important;
+      left: 10px !important;
+      bottom: 0 !important;
+      &-drag {
+        background: $white;
+      }
+    }
+  }
+  &Item {
+    &:hover {
+      opacity: 1;
+      img,
+      video {
+        transform: scale(1.1);
+      }
+    }
+    &__image {
+      width: 100%;
+      padding-bottom: 65%;
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      display: block;
+      img,
+      video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        pointer-events: none;
+        transition: 0.3s ease;
+      }
+    }
+    &__play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80px;
+      height: 80px;
+      z-index: 3;
+      background-color: #00000075;
+      border-radius: 50%;
+      cursor: pointer;
+      @include transition;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #ffffffd5;
+      transform: translate(-50%, -50%);
+      &:hover {
+        color: $white;
+        background: $black;
+      }
+      svg {
+        width: 24px;
+        height: 28px;
+        margin-left: 3px;
+      }
+    }
+    h2 {
+      margin-bottom: 36px;
+    }
+    p {
+      opacity: 0.7;
+    }
+  }
+}
+// 1460px
+@include xxxxlg-xxxxxlg {
+  .parts {
+    padding: 160px 0;
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .parts {
+    padding: 130px 0;
+    &__inner {
+      &-slider {
+        padding-bottom: 80px;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .parts {
+    padding: 90px 0;
+    &__inner {
+      &-slider {
+        padding-bottom: 50px;
+      }
+    }
+    &Item {
+      h2 {
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .parts {
+    padding: 70px 0;
+    &Item {
+      &__play {
+        width: 60px;
+        height: 60px;
+        svg {
+          width: 20px;
+          height: 24px;
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .parts {
+    padding: 50px 0;
+    &__inner {
+      &-slider {
+        padding-bottom: 30px;
+      }
+    }
+    &Item {
+      &__image {
+        margin-bottom: 16px;
+      }
+      &__play {
+        width: 50px;
+        height: 50px;
+        svg {
+          width: 16px;
+          height: 20px;
+        }
+      }
+      h2 {
+        margin-bottom: 16px;
+        font-size: 20px;
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.custom {
+  background: $black;
+  color: $white;
+  padding-top: 248px;
+  &__inner {
+    &-title {
+      margin-bottom: 115px;
+      text-align: center;
+    }
+    &-image {
+      width: 100%;
+      padding-bottom: 56%;
+      position: relative;
+      border-radius: 10px 10px 0 0;
+      overflow: hidden;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+  }
+  &Image {
+    width: 100%;
+  }
+}
+// 1460px
+@include xxxxlg-xxxxxlg {
+  .custom {
+    padding-top: 230px;
+    &__inner {
+      &-title {
+        margin-bottom: 90px;
+      }
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .custom {
+    padding-top: 200px;
+    &__inner {
+      &-title {
+        margin-bottom: 70px;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .custom {
+    padding-top: 180px;
+    &__inner {
+      &-title {
+        margin-bottom: 60px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .custom {
+    padding-top: 140px;
+    &__inner {
+      &-title {
+        margin-bottom: 50px;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .custom {
+    padding-top: 120px;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+        h2 {
+          font-size: 20px;
+        }
+      }
+      &-image {
+        padding-bottom: 65%;
+        border-radius: 8px 8px 0 0;
+      }
+    }
+  }
+}

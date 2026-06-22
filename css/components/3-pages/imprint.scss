@@ -1,0 +1,122 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.imprint {
+  &__inner {
+    padding: 158px 0 120px;
+    min-height: 100vh;
+    &-row {
+      display: flex;
+      justify-content: space-between;
+    }
+    &-col {
+      width: calc(50% - 15px);
+      h2 {
+        margin-bottom: 30px;
+      }
+      p {
+        b {
+          font-weight: 700;
+        }
+        a {
+          text-decoration: underline;
+          &.base {
+            text-decoration: unset;
+          }
+          &:hover {
+            opacity: 1;
+            color: $primary;
+          }
+        }
+      }
+    }
+    &-article {
+      p {
+        margin-bottom: 24px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      h5 {
+        font-weight: 700;
+        margin: 50px 0 25px 0;
+      }
+      h6 {
+        font-size: 17px;
+        font-weight: 400;
+        margin: 50px 0 25px 0;
+      }
+      strong {
+        font-weight: 700;
+      }
+      a {
+        color: $black;
+        font-weight: 500;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+// 1460px
+@include xxxxlg-xxxxxlg {
+  .imprint {
+    &__inner {
+      padding: 130px 0 100px;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .imprint {
+    &__inner {
+      padding: 100px 0 90px;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .imprint {
+    &__inner {
+      padding: 60px 0 90px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .imprint {
+    &__inner {
+      padding: 60px 0 70px;
+      &-row {
+        flex-direction: column;
+      }
+      &-col {
+        width: 100%;
+        margin-bottom: 50px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .imprint {
+    &__inner {
+      padding: 50px 0;
+      &-article {
+        h5,
+        h6 {
+          margin: 40px 0 20px;
+        }
+        p {
+          margin-bottom: 20px;
+        }
+      }
+      &-col {
+        h2 {
+          margin-bottom: 24px;
+        }
+      }
+    }
+  }
+}
